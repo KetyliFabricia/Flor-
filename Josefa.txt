@@ -3,3 +3,4 @@ Passso2: mkdir Flor
 Passo3: cd Flor 
 Passo4: git init 
 Passo5: Criar documento no repositório 
+Passo6: git add .
